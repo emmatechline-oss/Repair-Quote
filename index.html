@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REpair Qoute</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><h1>Repair Quote</h1><p>Instant price estimate for a repair shop site</p></header>
+  <main class="container">
+    <section class="card">
+      <h2>Your device</h2>
+      <div class="field"><span class="legend">Device type</span>
+      <div class="choices">
+        <label><input type="radio" name="device" value="phone" checked>Phone</label>
+        <label><input type="radio" name="device" value="laptop" checked>Laptop</label>
+        <label><input type="radio" name="device" value="tablet" checked>Tablet</label>
+      </div>
+    </div>
+    <div class="field"><label for="issue">Problem</label></div>
+      <select id="issue"><option value="screen">Cracked screen</option><option value="battery">Battery</option><option value="water">Water demage</option></select>
+  </div>
+  <div class="choices"><label><input type="checkbox" id="urgent">Urgent (same day)</label></div>
+  <button class="btn" id="quote-btn" type="button">Get quote</button>
+</section>
+<section class="card">
+  <h2>Estimate</h2>
+  <div class="result"><span class="label">Estimated price</span><span class="value" id="price">&mdash;</span></div>
+  <p id="summary" class="hint">Pick your options and press Get quote.</p>
+</section>
+  </main>
+  <script src="script.js"></script>
+</body>

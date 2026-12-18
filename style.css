@@ -1,0 +1,29 @@
+/* Shared starter styles. Colours live in :root so you can restyle in one place. */
+:root{--bg:#f4f4f6;--card:#fff;--text:#111;--muted:#666a73;--border:#dcdde2;--brand:#2f5bea;--brand-text:#fff;--ok-bg:#dcfce7;--ok:#166534;--warn-bg:#ffedd5;--warn:#9a3412;--bad-bg:#fee2e2;--bad:#991b1b}
+*{box-sizing:border-box; margin: 0;padding: o}
+body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;background: var(--bg);color: var(--text);min-height: 100vh}
+.topbar{padding: 14px 16px;background: var(--card);border-bottom: 1px solid var(--border)}
+.topbar h1{font-size: 1.15rem}
+.topbar p{font-size: .8rem;color: var(--muted);margin-top: 2px}
+.container{max-width:480px;margin: 0 auto;padding: 16px;display: grid;gap: 14px}
+.card{background: var(--card);border: 1px solid var(--border);border-radius: 12px;padding: 14px;display: grid;gap:12px}
+.card h2{font-size: 1rem}
+.field{display: grid;gap: 4px}
+.field label,.legend{font-size: .82rem;color: var(--muted)}
+input[type=number],input[type=text],select{padding: 10px 12px;border: 1px solid var(--border);border-radius: 8px;font-size: 1rem;width: 100%;background: #fff}
+.choices{display: flex;gap: 14px;flex-wrap: wrap}
+.choices label{display: flex;align-items: center;gap: 6px;font-size: .95rem;color: var(--text)}
+.row{display: flex;gap: 8px}
+.btn{padding: 11px 16px;border: 0;border-radius: 8px;background: var(--brand);color: var(--brand-text);font-size: 1rem;font-weight: 600;cursor: pointer}
+.btn--ghost{background: #fff;color: var(--text);border: 1px solid var(--border)}
+.result{background: #f0f3ff; border-radius: 10px;padding: 12px;display: grid;gap: 4px}
+.result .label{font-size: .8rem;color: var(--muted)}
+.result .value{font-size: 1.5rem;font-weight: 700}
+.badge{display: inline-block;padding: 4px 10px;border-radius: 999px;font-size: .8rem;font-weight: 600}
+.badge--ok{background: var(--ok-bg);color: var(--ok)}
+.badge--warn{background: var(--warn-bg);color: var(--warn)}
+.badge--bad{background: var(--bad-bg);color: var(--bad)}
+.counter{display: flex;align-items: center;justify-content: center;gap: 18px}
+.counter .num{font-size:2rem;font-weight:700;min-width: 60px;text-align: center}
+.message{font-size: 1rem;padding: 10px;border-radius: 8px;background: #f0f3ff}
+.hint{font-size: .8rem;color: var(--muted)}
